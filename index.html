@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+     <link rel="stylesheet" href="agosto.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de cadastro</title>
+</head>
+<body>
+
+<div class="video-background">
+  <iframe
+    src="https://www.youtube.com/embed/m1iTy0zJ8dU?si=UtMSxt-nMGvmN6lp&autoplay=1&mute=1&loop=1&playlist=m1iTy0zJ8dU&controls=0&showinfo=0&modestbranding=1"
+    frameborder="0"
+    allow="autoplay; fullscreen"
+    allowfullscreen>
+  </iframe>
+</div>
+
+    <div class="container">
+        <h2>Schedules for each model for the fashion show in 20/05/2026 - 20/06/2026</h2>
+        <form action="salvar.php" method="post">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="marca">Marca:</label>
+        <input type="text" id="marca" name="marca" required>
+
+        <label for="acessorio">Acessório: </label>
+        <input type="text" id="acessorio" name="acessorio" required>
+
+        <label for="id">ID: </label>
+        <input type="id" id="id" name="id" required>
+
+        <label for="horario">Horário:</label>
+        <input type="time" id="horario" name="horario" required>
+
+        <input type="submit" value="Cadastrar">
+    </form>
+    </div>
+</body>
+</html>
